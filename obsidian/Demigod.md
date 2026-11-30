@@ -39,12 +39,14 @@ Demigods start with the following:
 - **Seventh Sense**: You have a passive awareness and understanding of magical and nonmagical effects that fall within your domain. You have an acute sensation whenever such an effect is in your immediate vicinity. You may spend 1 Focus to gain intricate details of any effect that falls within your domain in your vicinity, and to detect effects in your domain over a larger area.   
 
 - **Domain Mastery**: When using you spend Focus as part of an action where you cast a spell, gain one of the following effects.   
-	- Ignore the cost of Amplifying or Diminishing one augment
-	- Reduce the base cost of your spell by 1
-
-- **Vengeful**: Injuries you inflict from spells are Severe. 
+	- Ignore the cost of applying an Augment
+	- Modify the potency of a spell (without changing its cost evaluation--just label it differently)
 
 - **Decree**: Spells you cast do not need a Somatic component. This ability cannot be used on spells that have augmented the Local augment. 
+
+- **Higher Being:** Your soul has become concentrated enough to qualify as somewhat divine in nature. You can identify and be identified by divine beings. Moreover, you can tell exactly what kind of magic someone is proficient with at a glance (Divine, Ley, Abyssal, etc). 
+  
+- ~~**Vengeful**: Injuries you inflict from spells are Severe.~~ 
 
 ---
 
@@ -82,7 +84,7 @@ Start with: 6 mana, 5 Focus, the *Harken Unto Me* ability, and another ability o
   
 - **Intervention:** Once between Recesses, when you participate in an Entwined action that fails, you may choose to protect your allies from the consequences of failing. Describe how you enact your Calling to shield your allies from harm.  
 
-- **Bless**: You may spend 1 Focus to grant an ally 1 AP. Describe how you empower your ally to enact your calling on your behalf. 
+- **Bless**: You may spend 1 Focus to grant an ally 1 AP. Describe how you empower your ally to enact your Calling on your behalf. 
 
 
   
