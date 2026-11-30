@@ -67,8 +67,8 @@ Start with: 8 mana, 4 Focus, the *Quickshot* Talent, the Snap Off ability, and a
 
 - **Shine Bright (formerly: Name Drop):** You've developed a reputation for your style of spellcasting, both in the types of spells you choose and the way you carry yourself while casting. When you cast a spell in a populated area, you are likely to find people who recognize you from your spellcasting, and who will offer you information for the low cost of talking about your magic with them for a few minutes. Moreover, during Recess, gain beats equal to the number of Spark abilities you have; these beats can only be spent to gather information from people, or to put yourself in contact with magical parties. 
 
-- **Inspire (formerly Pull Some Strings):** You have found a faint magical connection between yourself and those of your closest allies. When you participate in an Entwined action with a member of your party, up to one person of your choice may reroll their Whim roll before applying Fate. This effect allows for multiple rerolls, even if a player has a Talent that already grants them a reroll.  
+- **Inspire (formerly Pull Some Strings):** You have found a faint magical connection between yourself and those of your closest allies. When you participate in an Entwined action with a member of your party, up to one person of your choice may reroll their Whim roll before applying Fate. This effect allows for multiple rerolls, even if a player has a Talent or other special ability that already grants them a reroll.  
 
 - **Fission**: When you remove a Condition from an ally, that ally gains 2 mana for each level of the removed Condition. 
 
-- **Fuse**: You may cast Extreme spells as 3AP Swift Actions. If you do, they activate on the *following* round.
+- **Fuse**: You may cast Extreme spells as Swift Actions. If you do, they activate on the *following* round.
