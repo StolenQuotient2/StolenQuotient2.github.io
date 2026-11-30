@@ -28,7 +28,7 @@ Leys start with the following:
  
 - **Perpetual Flow**: At any time, you may spend 5 mana to restore 1 Focus.   
 
-- **Surge of Control**: When you Full-Attune, for the next spell you cast, Amplifying Augments only increases the cost of the spell by +1 instead of +2.   
+- **Surge of Control**: When you Full-Attune, until you cast a spell, applying Augments only increases the cost of the spell by at most +3. (regardless if the original cost effect was additive or multiplicative).    
 
 - **Confluence**: Whenever you Attune, you may have any number of other allies also Quick-Attune without spending Focus. This ability does not trigger other instances of itself.   
 
@@ -64,7 +64,7 @@ Start with: 12 max mana, 3 max focus, the *Take Aim* ability, and another abilit
 
 - **Sharpshooter:** You do not suffer difficulty or Fate penalties for choosing targets of spells that are particularly small, far, or specific, as long as the spell you are casting can theoretically hit the target.
 
-- **Lock and Load (formerly: Surge of Control)**: When you Full-Attune, for the next projectile spell you cast, applying Augments only increases the cost of the spell by +1 instead of +2.    
+- **Lock and Load (formerly: Surge of Control)**: When you Full-Attune, for the next projectile spell you cast, applying Augments only increases the cost of the spell by at most +3. (regardless if the original cost effect was additive or multiplicative).     
 
 - **Heightened Concentration**: Once between Recesses, you may Attune without spending Focus.
 
