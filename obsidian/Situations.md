@@ -47,18 +47,20 @@ Minor Actions (1AP):
   - \*[Full-Attuning]({% link obsidian/Attuning.md %}).  
   - [Assisting] on an action without casting a spell.   
   - \**Gathering Information:* [Specifying] a presented Threat. You may also use this action for any nontrivial information gathering. You may have to make an Action Roll to gain this information. 
+  - \**Push Through*: Ignore the penalty of a [Condition]({% link obsidian/Condition.md %}) you have for the round that is not an Injury, or Severe. 
   - *Exerting Yourself:* Completing a nontrivial physical task, such as feats of athletics or dexterity, provided that those tasks are plausible to complete without magical assistance. 
   - *Pressing Buttons*: Activating a magical item, or using a magical ability that does not cast a spell (Some items specify that using them is a Swift action, instead of Standard.)
-  - Using a \[Prepared\] action that did not have its condition met this round.   
+<!-- OBSIDIAN COMMENT THAT HAS BEEN REMOVED -->
 
 Major Actions (2AP):  
   - Casting a Minor, Major, or Extreme spell for any reason.  
   - Making a nonmagical attack.  
-  - \*\[Preparing\] a 2AP action.   
+  - \**Adrenaline:* Ignore the penalty of a Severe Condition or an Injury for the round. 
+<!-- OBSIDIAN COMMENT THAT HAS BEEN REMOVED -->
 
 Extreme Actions (4AP):  
   - (Currently, there are no default 4AP actions. Some special abilities will specify being able to take actions as 4AP actions.)
-  - \*\[Preparing\] a 4AP action.   
+<!-- OBSIDIAN COMMENT THAT HAS BEEN REMOVED -->
 
 
 ## *Entwined Actions*
@@ -67,24 +69,7 @@ Players who want to take actions at the same time may choose to take an *Entwine
 
 Each player in the entwined action chooses what action they wish to do, and pays any costs for it. Then, each player in the entwined action makes an Action Roll, with a penalty to the final score equal to one less than the total number of players in the entwined action (e.g. an entwined action with three people participating will suffer a -2). If *any* of the players participating in the Entwined action succeed their roll, *everyone* succeeds in the action. 
 
-## *Prepared Actions*
-
-While you can't have more than 4AP at one time, you can "bank" some of these action points by preparing actions. <!-- OBSIDIAN COMMENT THAT HAS BEEN REMOVED --> 
-Preparing an action is a Swift action, regardless of how many action points you put into it. When you prepare an action, describe two things: 1. a loose description of the action you intend to take and 2. a triggering condition.  Example: "When I am attacked..." (Trigger) "...I will cast a Major spell to defend myself" (Description). 
-
-The only condition on the description of your action is that it must align with the amount of action points you are spending--you cannot change this number down the line. The trigger has to be specific enough that it won't just happen ambiently (e.g. "when a turn passes" is not a legal trigger). 
-
-Once you have prepared an action, you may take a Standard Action on any future turn in order to use it. If you know that the triggering condition was met immediately prior to taking the action, doing so costs 0AP. If not, taking the prepared action can still be done, but costs 1AP. 
-
-### ***Translating Ability Timings*** 
-0-3AP actions can be done in Free Play without concern. Effects that say “once per round” translate to “once per scene”. Abilities that say “once per situation” do not apply in free play. Abilities that say “once between rests/recesses” work as intended
-
-### *Optional Rule: {This needs a name. Combo actions?}*
-
-This is an optional rule. Ask your GM if its in play. 
-
-You may declare a prepared action to be {special}. {Special prepared actions} can only be used the turn immediately after they have been prepared, and only if their trigger is met. When you take a {special prepared action}, the action has +1 Fate. 
-
+<!-- OBSIDIAN COMMENT THAT HAS BEEN REMOVED -->
 
 
 ---
