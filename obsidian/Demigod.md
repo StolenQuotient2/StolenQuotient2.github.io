@@ -39,8 +39,9 @@ Demigods start with the following:
 - **Seventh Sense**: You have a passive awareness and understanding of magical and nonmagical effects that fall within your domain. You have an acute sensation whenever such an effect is in your immediate vicinity. You may spend 1 Focus to gain intricate details of any effect that falls within your domain in your vicinity, and to detect effects in your domain over a larger area.   
 
 - **Domain Mastery**: When using you spend Focus as part of an action where you cast a spell, gain one of the following effects.   
-	- Ignore the cost of applying an Augment
+	- Reduce the additional cost of applying augments by 1, to a minimum of 1 (first augment costs 1 mana, the second 1, the third 2, etc.). 
 	- Modify the potency of a spell (without changing its cost evaluation--just label it differently)
+	- Ignore the penalty of a Condition you have that would affect your spellcasting
 
 - **Decree**: Spells you cast do not need a Somatic component. This ability cannot be used on spells that have augmented the Local augment. 
 
