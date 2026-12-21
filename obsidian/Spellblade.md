@@ -32,7 +32,7 @@ Spellblades start with the following:
 
 - **Stand With Me**: Whenever an ally standing within your *Blood Circle* is targeted by an attack or spell, you may spend 3 mana and 1 AP to manifest a magical impulse that intercepts the effect. If the effect is nonmagical, or takes the form of a projectile, the effect is fully nullified. Otherwise, the ally gains +1 Fate to any actions to prevent the effect. 
 
-- **Steadfast**: When you take an action, you may spend 1 Focus to ignore the Fate penalties from any injuries you have.  ~~You are more resilient to injuries in general. If you are not Severely Injured, injuries you take cannot compound, and when you are Severely injured, your chance to compound injuries is reduced by 25% back to the standard 50% chance.~~ 
+- **Steadfast**: When you take an action or use an ability that allows you to ignore the penalties from a Condition, you may spend 1 Focus to remove that penalty until your next Recess (note: this does not remove the Condition, just the penalty). ~~When you take an action, you may spend 1 Focus to ignore the Fate penalties from any injuries you have.  ~~
 
 - **Proxy**: *Blood Circle* also applies to a sphere centered around your spellblade, even when you are not carrying it—as long as you are certain of the spellblade's location. You may spend 2 mana at any time to instantly return your spellblade to your hand, regardless of its current location.
 
