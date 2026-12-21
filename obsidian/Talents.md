@@ -17,7 +17,7 @@ Talents can be taken by any origin in place of an origin ability. Some of these 
 {Whenever a talent tells you that you may reroll, you can only reroll a total of once per action.}
 
 - **Specialized Spellcaster**  
-	-  Pick an Augment. When you cast a spell with that Augment, the augment only increases the cost of your spell by +1; if you augment both directions in the row of your chosen augment, the total cost of the spell is only multiplied by 1.5 (rounded up) instead of 2 when the doubling effect is applied.   
+	-  Pick an Augment. When you cast a spell with that Augment, reduce the additional cost of applying that augment by 1 (to a minimum of 1); if you augment both directions in the row of your chosen augment, the total cost of the spell is only multiplied by 1.5 (rounded up) instead of 2 when the doubling effect is applied.   
 	- You may take this Talent any number of times, but must choose a different Augment each time.   
 - **Quickshot**  
 	- When you cast a spell that wouldn’t otherwise be affected by the Snap augment, you may choose to Amplify the Snap augment to cast the spell as a Swift action, or to reduce the AP cost of casting the spell by 1, to a minimum of 1.   
@@ -40,7 +40,7 @@ Talents can be taken by any origin in place of an origin ability. Some of these 
 - **Insider**   
 	- Choose a Faction. You possess a greater than average knowledge of the workings, plans, and members of that faction. When you take an action to interact with members of this faction, you may reroll your Whim roll before applying Fate. You may take this talent multiple times, but only once for each Faction.   
 - **Medicinal**  
-	- You understand advanced knowledge of human physiology and have studied Healing Magic. You may cast spells (in the standard way, see \[Spellcasting\]) to restore the injury levels of your companions as an action. The GM will assign a difficulty level for this action based on the level of injury of those you are healing (stronger injuries correspond to more difficult rolls). You may amplify Power to gain 1 Fate for this action.   
+	- You understand advanced knowledge of human physiology and have studied Healing Magic. You may cast spells (in the standard way, see \[Spellcasting\]) to remove Injuries from your companions. The GM will assign a difficulty level for this action based on the level of injury of those you are healing (stronger injuries correspond to more difficult rolls). If you do this during Recess, you may reroll your Whim roll before applying Fate.    
 - **Runic**
 	- You can read, write, speak, and comprehend the language of *Runic*, which underlies magic as a whole, but especially the magic of [Ritualists]({% link obsidian/Ritualist.md %}) and Enchanters. When you take an action to decipher the meaning of runic text, or determine the effect of an ongoing spell or enchantment, you may reroll your Whim roll before applying Fate. 
 - Artifice  
