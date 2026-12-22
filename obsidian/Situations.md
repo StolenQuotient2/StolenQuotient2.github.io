@@ -47,7 +47,7 @@ Minor Actions (1AP):
   - \*[Full-Attuning]({% link obsidian/Attuning.md %}).  
   - [Assisting] on an action without casting a spell.   
   - \**Gathering Information:* [Specifying] a presented Threat. You may also use this action for any nontrivial information gathering. You may have to make an Action Roll to gain this information. 
-  - \**Push Through*: Ignore the penalty of a [Condition]({% link obsidian/Condition.md %}) you have for the round that is not an Injury, or Severe. 
+  - \**Push Through*: Ignore the penalty of a [Condition]({% link obsidian/Conditions.md %}) you have for the round that is not an Injury, or Severe. 
   - *Exerting Yourself:* Completing a nontrivial physical task, such as feats of athletics or dexterity, provided that those tasks are plausible to complete without magical assistance. 
   - *Pressing Buttons*: Activating a magical item, or using a magical ability that does not cast a spell (Some items specify that using them is a Swift action, instead of Standard.)
 <!-- OBSIDIAN COMMENT THAT HAS BEEN REMOVED -->
