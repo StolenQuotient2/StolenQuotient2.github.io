@@ -38,7 +38,6 @@ Free Actions (0AP):
   - \*Communicating and coordinating with party members  
   - \*Short commands or messages to non-party members  
   - \*Walking or running short distances.   
-  - Using a \[Prepared\] action that had its condition met this round.  
   - \**Push your Limits* - Spend 1 Focus to gain 1 AP. 
   - *Waiting* – Do nothing (but trigger the AP bonus for taking a Standard Action). 
   - \*[Quick-Attuning]({% link obsidian/Attuning.md %}). 
@@ -56,6 +55,7 @@ Major Actions (2AP):
   - Casting a Minor, Major, or Extreme spell for any reason.  
   - Making a nonmagical attack.  
   - \**Adrenaline:* Ignore the penalty of a Severe Condition or an Injury for the round. 
+  - \**THE POWER OF FRIENDSHIP!!*: Allow an ally to ignore the penalty of a Condition for the round. 
 <!-- OBSIDIAN COMMENT THAT HAS BEEN REMOVED -->
 
 Extreme Actions (4AP):  
